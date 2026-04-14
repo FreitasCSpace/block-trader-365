@@ -1,0 +1,293 @@
+- generic [ref=e3]:
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - link [ref=e7] [cursor=pointer]:
+        - /url: /
+        - img [ref=e8]
+      - link "LAUNCH APP" [ref=e13] [cursor=pointer]:
+        - /url: /app
+        - button "LAUNCH APP" [ref=e14]: LAUNCH APP
+  - generic [ref=e17]:
+    - heading "Self-Improving AI Trading Agents" [level=1] [ref=e18]:
+      - generic [ref=e19]: Self-Improving
+      - text: AI Trading Agents
+    - generic [ref=e20]: Autonomous agents that learn from every trade, adapt to market regimes, and optimize themselves. Built on Base with Claude AI at every decision point.
+    - link "START TRADING" [ref=e21] [cursor=pointer]:
+      - /url: /app
+      - button "START TRADING" [ref=e22]: START TRADING
+  - generic [ref=e26]:
+    - heading "Smart Contract" [level=2] [ref=e27]
+    - generic [ref=e28]:
+      - generic [ref=e29]:
+        - generic [ref=e30]: "0x706e1963ba410a548673b46d694104391fb7dca5"
+        - link [ref=e31] [cursor=pointer]:
+          - /url: https://basescan.org/address/0x706e1963ba410a548673b46d694104391fb7dca5
+          - img [ref=e32]
+      - button "COPY" [ref=e34] [cursor=pointer]: COPY
+  - generic [ref=e36]:
+    - generic [ref=e37]:
+      - heading "AI Agents" [level=2] [ref=e38]
+      - paragraph [ref=e39]: "Your personal trading engines on the Base network: deploy autonomous agents, fine-tune their strategies, and let them work 24/7 with seamless x402-compatible payments and real-time onchain intelligence"
+      - button "EXPLORE AGENT MARKETPLACE" [ref=e41] [cursor=pointer]: EXPLORE AGENT MARKETPLACE
+    - img "AI Processor" [ref=e43]
+  - generic [ref=e45]:
+    - generic [ref=e46]:
+      - img [ref=e47]
+      - generic [ref=e61]:
+        - generic [ref=e62]: +
+        - list [ref=e64]:
+          - listitem [ref=e65]: "0"
+          - listitem [ref=e66]: "1"
+          - listitem [ref=e67]: "2"
+          - listitem [ref=e68]: "3"
+          - listitem [ref=e69]: "4"
+          - listitem [ref=e70]: "5"
+          - listitem [ref=e71]: "6"
+          - listitem [ref=e72]: "7"
+          - listitem [ref=e73]: "8"
+          - listitem [ref=e74]: "9"
+        - list [ref=e76]:
+          - listitem [ref=e77]: "0"
+          - listitem [ref=e78]: "1"
+          - listitem [ref=e79]: "2"
+          - listitem [ref=e80]: "3"
+          - listitem [ref=e81]: "4"
+          - listitem [ref=e82]: "5"
+          - listitem [ref=e83]: "6"
+          - listitem [ref=e84]: "7"
+          - listitem [ref=e85]: "8"
+          - listitem [ref=e86]: "9"
+        - list [ref=e88]:
+          - listitem [ref=e89]: "0"
+          - listitem [ref=e90]: "1"
+          - listitem [ref=e91]: "2"
+          - listitem [ref=e92]: "3"
+          - listitem [ref=e93]: "4"
+          - listitem [ref=e94]: "5"
+          - listitem [ref=e95]: "6"
+          - listitem [ref=e96]: "7"
+          - listitem [ref=e97]: "8"
+          - listitem [ref=e98]: "9"
+        - list [ref=e100]:
+          - listitem [ref=e101]: "0"
+          - listitem [ref=e102]: "1"
+          - listitem [ref=e103]: "2"
+          - listitem [ref=e104]: "3"
+          - listitem [ref=e105]: "4"
+          - listitem [ref=e106]: "5"
+          - listitem [ref=e107]: "6"
+          - listitem [ref=e108]: "7"
+          - listitem [ref=e109]: "8"
+          - listitem [ref=e110]: "9"
+        - list [ref=e112]:
+          - listitem [ref=e113]: "0"
+          - listitem [ref=e114]: "1"
+          - listitem [ref=e115]: "2"
+          - listitem [ref=e116]: "3"
+          - listitem [ref=e117]: "4"
+          - listitem [ref=e118]: "5"
+          - listitem [ref=e119]: "6"
+          - listitem [ref=e120]: "7"
+          - listitem [ref=e121]: "8"
+          - listitem [ref=e122]: "9"
+    - generic [ref=e124]:
+      - heading "Earn Points by using BlockTrader365" [level=2] [ref=e125]
+      - paragraph [ref=e126]: Every time you make a swap or use our bridge services, you are accumulating points. The points will give eligibility to airdrops, NFTs and exclusive access to new listing offers.
+      - link "GO TO LEADERBOARD" [ref=e127] [cursor=pointer]:
+        - /url: /leaderboard
+        - button "GO TO LEADERBOARD" [ref=e128]: GO TO LEADERBOARD
+  - generic [ref=e130]:
+    - img [ref=e131]
+    - heading "Add Liquidity. Earn Yield. Grow the Ecosystem." [level=2] [ref=e137]
+    - paragraph [ref=e138]:
+      - text: Earn passive APY by supplying BT365 and USDC to the official Uniswap V3 pool on Base.
+      - text: Liquidity providers earn swap fees and boosted BT365 rewards - fully non-custodial and withdrawable at any time.
+    - generic [ref=e139]:
+      - generic [ref=e140]:
+        - generic [ref=e141]:
+          - img "BT365" [ref=e143]
+          - generic [ref=e144]:
+            - generic [ref=e145]: BT365 / USDC
+            - generic [ref=e146]: Uniswap V3 - Base Network
+          - generic [ref=e147]: 1% Fee Tier
+        - paragraph [ref=e148]: The official BT365/USDC liquidity pool powers all swaps on the BlockTrader365 platform. By providing liquidity, you earn a share of trading fees while supporting the ecosystem.
+        - generic [ref=e149]:
+          - button "ADD LIQUIDITY" [ref=e150] [cursor=pointer]: ADD LIQUIDITY
+          - link "VIEW ON DEXSCREENER" [ref=e151] [cursor=pointer]:
+            - /url: https://dexscreener.com/base/0x069812b38fd4a5490580a463B10523314a04F096
+            - button "VIEW ON DEXSCREENER" [ref=e152]: VIEW ON DEXSCREENER
+      - generic [ref=e153]:
+        - generic [ref=e154]:
+          - img [ref=e155]
+          - text: Live Pool Metrics
+          - progressbar [ref=e157]:
+            - img [ref=e158]
+        - generic [ref=e160]:
+          - generic [ref=e161]:
+            - img [ref=e163]
+            - generic [ref=e165]:
+              - generic [ref=e166]: Total APR
+              - generic [ref=e167]: 12-38%
+              - generic [ref=e168]: Pool Fees + Mining Rewards
+          - generic [ref=e169]:
+            - img [ref=e171]
+            - generic [ref=e173]:
+              - generic [ref=e174]: Pool Fee APR
+              - generic [ref=e175]: 0%
+              - generic [ref=e176]: From trading fees
+          - generic [ref=e177]:
+            - img [ref=e179]
+            - generic [ref=e181]:
+              - generic [ref=e182]: Mining APR
+              - generic [ref=e183]: 0%
+              - generic [ref=e184]: BT365 token rewards
+          - generic [ref=e185]:
+            - img [ref=e187]
+            - generic [ref=e189]:
+              - generic [ref=e190]: Total Value Locked
+              - generic [ref=e191]: $0
+              - generic [ref=e192]: Pool liquidity
+        - generic [ref=e193]: Data refreshes automatically - Powered by GeckoTerminal API
+  - generic [ref=e195]:
+    - heading "Supported Chains" [level=2] [ref=e196]
+    - generic [ref=e198]:
+      - generic "ethereum" [ref=e199]:
+        - img [ref=e200]
+        - generic "is-live" [ref=e209]: Live
+      - generic "solana" [ref=e210]:
+        - img [ref=e211]
+        - generic "is-live" [ref=e213]: Live
+      - generic "arbitrum" [ref=e214]:
+        - img [ref=e215]
+        - generic "is-live" [ref=e224]: Live
+      - generic "base" [ref=e225]:
+        - img [ref=e226]
+        - generic "is-live" [ref=e487]: Live
+      - img [ref=e488]
+  - generic [ref=e548]:
+    - img [ref=e549]
+    - heading "Our Benefits" [level=2] [ref=e555]
+    - generic [ref=e556]:
+      - generic [ref=e557]:
+        - img [ref=e559]
+        - heading "Intelligent Automation" [level=4] [ref=e562]
+        - paragraph [ref=e563]: BlockTrader365 lets you deploy AI-powered, Base-native agents that automate trading, yield generation, liquidity management, and portfolio monitoring—working 24/7 on your behalf with precision and efficiency.
+      - generic [ref=e564]:
+        - img [ref=e566]
+        - heading "Onchain Portfolio Insights" [level=4] [ref=e568]
+        - paragraph [ref=e569]: "Track your entire portfolio across Base, Ethereum, and Arbitrum with real-time data: PnL, average purchase price, 24h change, liquidity depth, LP health, and advanced analytics—all in one simple dashboard."
+      - generic [ref=e570]:
+        - img [ref=e572]
+        - heading "x402 Agent Payments" [level=4] [ref=e574]
+        - paragraph [ref=e575]: Our platform is built to support the next generation of machine-to-machine finance. Agents can handle subscription fees, data access, and execution costs seamlessly through x402-ready payment flows, making automated trading more flexible than ever.
+      - generic [ref=e576]:
+        - img [ref=e578]
+        - heading "Self-custody of Funds" [level=4] [ref=e580]
+        - paragraph [ref=e581]: Simply connect with your web3 wallet and start trading. Trading on BlockTrader365 requires no deposit of funds to our platform, which means you are in total control at all times.
+      - generic [ref=e582]:
+        - img [ref=e584]
+        - heading "Onchain Transparency" [level=4] [ref=e586]
+        - paragraph [ref=e587]: Every trade on BlockTrader365 is directly conducted onchain, and can be viewed on the specific block explorer. For us, transparency is everything.
+      - generic [ref=e588]:
+        - img [ref=e590]
+        - heading "Enhanced Security" [level=4] [ref=e592]
+        - paragraph [ref=e593]: Trading through BlockTrader365 gives you another layer of security as all listed products have gone through a vetting process. It's important for us to eliminate or at least drastically reduce fraud in the crypto space.
+  - generic [ref=e594]:
+    - heading "50+ Market Listed" [level=2] [ref=e595]
+    - generic [ref=e596]:
+      - generic [ref=e597]:
+        - generic [ref=e598]: BT365
+        - generic [ref=e599]: AAVE
+      - generic [ref=e600]:
+        - generic [ref=e601]:
+          - img [ref=e602]
+          - text: ARBITRUM
+        - generic [ref=e611]:
+          - img [ref=e612]
+          - text: ETHEREUM
+        - generic [ref=e621]: CLANKER
+        - generic [ref=e622]: AIXBT
+        - generic [ref=e623]: BNKR
+      - generic [ref=e624]:
+        - generic [ref=e625]: BRETT
+        - generic [ref=e626]: SYNTHETIX
+        - generic [ref=e627]: CHAD
+        - generic [ref=e628]: VIRTUAL
+        - generic [ref=e629]: PEPE
+        - generic [ref=e630]: TOSHI
+        - generic [ref=e631]: FARTCOIN
+      - generic [ref=e632]:
+        - generic [ref=e633]: AERO
+        - generic [ref=e634]: RENDER
+        - generic [ref=e635]: FETCH.AI
+        - generic [ref=e636]: DRB
+        - generic [ref=e637]: PENDLE
+        - generic [ref=e638]: CHAINLINK
+        - generic [ref=e639]: DOGINME
+      - generic [ref=e640]:
+        - generic [ref=e641]: ONDO
+        - generic [ref=e642]: KEYCAT
+        - generic [ref=e643]: OCEAN
+        - generic [ref=e644]: EIGEN
+        - generic [ref=e645]: PAAL
+        - generic [ref=e646]: BOOP
+        - generic [ref=e647]: REALIO NETWORK
+  - generic [ref=e649]:
+    - img [ref=e650]
+    - generic [ref=e655]:
+      - paragraph [ref=e657]: Our mission is to deliver the best multi-EVM experience on chain
+      - link "START TRADING" [ref=e659] [cursor=pointer]:
+        - /url: /app
+        - button "START TRADING" [ref=e660]: START TRADING
+  - generic [ref=e663]:
+    - heading "Contact Us" [level=2] [ref=e664]
+    - generic [ref=e665]:
+      - generic [ref=e666]:
+        - generic [ref=e669]:
+          - textbox "Full Name" [ref=e670]
+          - group
+        - generic [ref=e673]:
+          - textbox "Website" [ref=e674]
+          - group
+      - generic [ref=e677]:
+        - textbox "Email" [ref=e678]
+        - group
+      - generic [ref=e681]:
+        - textbox "Text" [ref=e682]
+        - group
+      - button "SEND REQUEST" [ref=e683] [cursor=pointer]: SEND REQUEST
+  - contentinfo [ref=e687]:
+    - generic [ref=e688]:
+      - link [ref=e689] [cursor=pointer]:
+        - /url: /
+        - img [ref=e690]
+      - generic [ref=e695]:
+        - generic [ref=e696]:
+          - link "API Docs" [ref=e697] [cursor=pointer]:
+            - /url: /agents/api
+          - link "Terms of Service" [ref=e698] [cursor=pointer]:
+            - /url: /terms
+          - link "Privacy Policy" [ref=e699] [cursor=pointer]:
+            - /url: /privacy
+        - generic [ref=e700]:
+          - link [ref=e701] [cursor=pointer]:
+            - /url: https://medium.com/@blocktrader365.com
+            - img [ref=e702]
+          - link [ref=e704] [cursor=pointer]:
+            - /url: https://twitter.com/blocktrader365
+            - img [ref=e705]
+          - link [ref=e707] [cursor=pointer]:
+            - /url: https://t.me/blocktrader365official
+            - img [ref=e708]
+          - link [ref=e710] [cursor=pointer]:
+            - /url: mailto:business@blocktrader365.com
+            - img [ref=e711]
+          - link [ref=e713] [cursor=pointer]:
+            - /url: https://www.coingecko.com/en/coins/blocktrader365
+            - img [ref=e714]
+          - link [ref=e723] [cursor=pointer]:
+            - /url: https://dexscreener.com/base/0x069812b38fd4a5490580a463b10523314a04f096
+            - img [ref=e724]
+          - link [ref=e727] [cursor=pointer]:
+            - /url: https://www.dextools.io/app/en/token/bt365
+            - img [ref=e728]
